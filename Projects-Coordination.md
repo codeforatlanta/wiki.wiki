@@ -91,6 +91,7 @@ The opening session will start at about 6:30. Let me know if you have any questi
 
 Thanks,
 __YOUR_NAME__
+```
 
 ## Morning of: Ask for breakouts one last time ##
 
@@ -110,6 +111,7 @@ and we can discuss creating a breakout group.
 
 Thanks,
 __YOUR_NAME__
+```
 
 ## During the event ##
 

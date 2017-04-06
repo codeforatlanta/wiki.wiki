@@ -1,5 +1,5 @@
 ### [[Home]]
 
 ### [[Civic Hack Nights]]
-* one
-* two
+* [[Event Coordination]]
+* [[Projects Coordination]]

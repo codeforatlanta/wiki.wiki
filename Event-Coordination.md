@@ -7,7 +7,7 @@ https://www.meetup.com/codeforatlanta/
 * Facebook
 * Twitter
 
-## Morning of event ##
+## Day of event ##
 
 * Order pizza
 * Finalize introductory slides

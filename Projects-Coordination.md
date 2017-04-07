@@ -1,6 +1,6 @@
 The Projects Coordinator role for a civic hack night can be performed by any member of the leadership team. While it fits most closely with the Projects Lead role, any other Leads can volunteer to coordinate projects for a given month. Being a Projects Coordinator is a great way to be more involved with the membership and to better understand what's needed for projects to be successful.
 
-The Projects Coordinator's goal is to **organize one project for every 10 attendees who have RSVPed to the event, plus one additional project**. For example, if 34 people RSVP, there should be at least four projects `((34 / 10 = 3) + 1 = 4)`. If 47 people RSVP, there should be at least six projects `((47 / 10 = 5) + 1 = 6)`.
+The Projects Coordinator's goal is for there to be **one project for every 10 attendees who have RSVPed to the event, plus one additional project**. For example, if 34 people RSVP, there should be at least four projects `((34 / 10 = 3) + 1 = 4)`. If 47 people RSVP, there should be at least six projects `((47 / 10 = 5) + 1 = 6)`.
 
 The Projects Coordinator is expected to follow this timeline:
 

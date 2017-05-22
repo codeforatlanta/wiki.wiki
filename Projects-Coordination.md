@@ -9,6 +9,8 @@ The Projects Coordinator is expected to follow this timeline:
 * On Thursday for a Monday hack night
 * On Friday for a Tuesday hack night
 
+#### Directly email previous breakouts ####
+
 In the "Hack Nights" folder in Google Drive, view the breakout group slide decks for the previous two hack nights. Go through each breakout group that has participated and send direct emails to the lead for each project. Email addresses can be found in Slack in the profile for each user, or you can ask the previous projects coordinator. Here's a sample template for an email:
 
 > Subject: Civic hack night
@@ -28,9 +30,13 @@ In the "Hack Nights" folder in Google Drive, view the breakout group slide decks
 
 Use your @codeforatlanta.org email address for all communications.
 
-Next, set up the pitch deck. Go back to the "Hack Nights" folder in Google Drive. Open the most recent "Breakout Groups" presentation and make a copy of it by going to File | Make a Copy. Close the original presentation so that you don't mistakenly overwrite it. For the new copy, change the date to the upcoming civic hack night in the file name and on the first slide. Hit the "Share" button on the upper-right corner and ensure that "Anyone with the link can edit".
+#### Create a fresh pitch deck ####
+
+Next, set up a new pitch deck based on the previous one. Go back to the "Hack Nights" folder in Google Drive. Open the most recent "Breakout Groups" presentation and make a copy of it by going to File | Make a Copy. Close the original presentation so that you don't mistakenly overwrite it. For the new copy, change the date to the upcoming civic hack night in the file name and on the first slide. Hit the "Share" button on the upper-right corner and ensure that "Anyone with the link can edit".
 
 ![screenshot](http://i.imgur.com/4owfYN3.png)
+
+#### Handle responses ####
 
 As you get replies from ongoing projects, direct them to edit their slide in the new slide deck with any updates they have:
 
@@ -49,6 +55,8 @@ As you get replies from ongoing projects, direct them to edit their slide in the
 
 * On Friday for a Monday hack night
 * On Monday for a Tuesday hack night
+
+#### Send email blast ####
 
 Send out a Meetup message to all attendees of the event. Go to the event page and choose Email Attendees from the right sidebar Tools dropdown menu:
 
@@ -70,8 +78,9 @@ Here's a sample template for an email:
 >
 > %__YOUR_NAME__%
 
-
 It's important to include your @codeforatlanta.org email address in the body, as Meetup does not set the email's `reply-to` field to your address.
+
+#### Handle responses ####
 
 When you receive affirmative replies, evaluate that the project fits the "civic-minded, social-good" criteria we have for projects. The most routine breakout group ideas we reject are for-profit startup ideas. Ask other leads if you have doubts.
 
@@ -97,8 +106,9 @@ Right-click on that slide in the sidebar, and choose Duplicate. Update the group
 
 ## Morning of: Ask for breakouts one last time ##
 
-Go to the event page and email attendees one more time:
+#### Send another email blast ####
 
+Go to the event page and email attendees one more time:
 
 > Subject: Civic hack night this evening
 >
@@ -112,6 +122,7 @@ Go to the event page and email attendees one more time:
 >
 > %__YOUR_NAME__%
 
+Handle incoming responses again, following the procedure from the previous day.
 
 ## During the event ##
 

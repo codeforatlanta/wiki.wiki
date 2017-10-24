@@ -62,7 +62,11 @@ Send out a Meetup message to all attendees of the event. Go to the event page an
 
 ![screenshot](http://i.imgur.com/ClFwLbE.png)
 
-Here's a sample template for an email:
+Choose to receive replies directly to your email address:
+
+![email members - code for atlanta atlanta ga meetup 2017-10-24 10-33-01](https://user-images.githubusercontent.com/417/31949208-c7104748-b8a6-11e7-8afe-1e8157f3082c.png)
+
+Then use this sample template for the email:
 
 > Subject: Have a project for civic hack night?
 >
@@ -114,7 +118,7 @@ Go to the event page and email attendees one more time:
 >
 > Hey y'all,
 >
-> We're all set for our meetup this evening at %__TIME_VENUE__%. Please update your RSVP accordingly if your plans have changed.
+> We're all set for our meetup this evening at %__TIME_VENUE__%. Remember to bring a laptop. Please update your RSVP accordingly if your plans have changed.
 >
 > We still have room for a few more projects. Any idea that is civic-minded or for social good is fair game. If you have an idea you'd like to work on, please reply directly to me at %__YOUR_EMAIL__% and we can discuss creating a breakout group.
 >

@@ -82,7 +82,6 @@ Then use this sample template for the email:
 >
 > %__YOUR_NAME__%
 
-It's important to include your @codeforatlanta.org email address in the body, as Meetup does not set the email's `reply-to` field to your address.
 
 #### Handle responses ####
 

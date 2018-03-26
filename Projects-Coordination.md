@@ -121,6 +121,10 @@ Go to the event page and email attendees one more time:
 >
 > We still have room for a few more projects. Any idea that is civic-minded or for social good is fair game. If you have an idea you'd like to work on, please reply directly to me at %__YOUR_EMAIL__% and we can discuss creating a breakout group.
 >
+> If you haven't joined our Slack organization yet, please do so at:
+>
+> http://slack.codeforatlanta.org
+>
 > Thanks,
 >
 > %__YOUR_NAME__%

@@ -4,10 +4,10 @@ The Projects Coordinator's goal is for there to be **one project for every 10 at
 
 The Projects Coordinator is expected to follow this timeline:
 
-## 2 weekdays before: Ask ongoing projects to return ##
+## 1 weekday before: Ask ongoing projects to return ##
 
-* On Thursday for a Monday hack night
-* On Friday for a Tuesday hack night
+* On Friday for a Monday hack night
+* On Monday for a Tuesday hack night
 
 #### Directly email previous breakouts ####
 

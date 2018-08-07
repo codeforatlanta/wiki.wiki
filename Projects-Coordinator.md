@@ -133,5 +133,5 @@ Handle incoming responses again, following the procedure from the previous day.
 
 ## During the event ##
 
-The event coordinator will emcee the opening session, and then ask you to the stage to go over each breakout group. Manage the advancing of slides and calling up of each breakout group leader to the front of the room. After all the breakout groups have presented their pitches, hand it back to the emcee.
+The emcee will handle the opening session, and then ask you to the stage to go over each breakout group. Manage the advancing of slides and calling up of each breakout group leader to the front of the room. After all the breakout groups have presented their pitches, hand it back to the emcee.
 

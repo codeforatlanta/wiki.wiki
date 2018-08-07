@@ -1,5 +1,7 @@
 ### [[Home]]
 
 ### [[Civic Hack Nights]]
-* [[Event Coordination]]
-* [[Projects Coordination]]
+* [[Venue Coordinator]]
+* [[Projects Coordinator]]
+* [[Emcee]]
+* [[Greeter]]

@@ -4,7 +4,7 @@
 * Buy ice
 * Bring soda, swag, and supplies
 
-To calculate the pizza order, divide the total number of RSVPs on Meetup by 7, then round up to the nearest whole number. So 60 attendees / 7 = 8.51, meaning 9 pizzas. Split pizza order evenly between cheese, pepperoni, sausage, and veggie. Luigi has the log in credentials to order pizza online.
+To calculate the pizza order, divide the total number of RSVPs on Meetup by 7, then round up to the nearest whole number. So 60 attendees / 7 = 8.51, meaning 9 pizzas. Split the pizza order evenly between cheese, pepperoni, sausage, and veggie. Luigi has the log in credentials to order pizza online.
 
 For an RSVP account of under 40, bring 2 bottles of soda. For over 40, bring 3 bottles.
 

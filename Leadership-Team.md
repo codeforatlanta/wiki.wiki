@@ -5,8 +5,8 @@ This page is for current and prospective leadership team members. It's published
 As a member of the leadership team at Code for Atlanta, you're expected to be a present and active participant in all aspects of our Brigade. That doesn't mean you have to be at every single event. But it does mean that you should be contributing in some capacity on a regular basis. If you don't think you'll be available to contribute meaningfully in the foreseeable future, please bow out of the leadership team, so that others may step up and take your spot. 
 
 Contributing your time and talent can mean any of these:
-* Being present at hack nights and taking on one of the official hack night roles
-* Being present at hack nights and leading or contributing to projects
+* Attending civic hack nights and taking on one of the official hack night roles
+* Attending civic hack nights and leading or contributing to projects
 * Helping to organize and run the larger weekend events we put on a couple times a year
 * Representing Code for America at other events around metro Atlanta
 * Cultivating partnerships with non-profits, government agencies, and potential corporate sponsors

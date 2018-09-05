@@ -6,8 +6,8 @@ The Projects Coordinator is expected to follow this timeline:
 
 ## 1 weekday before: Ask ongoing projects to return ##
 
-* On Friday for a Monday hack night
-* On Monday for a Tuesday hack night
+* On Friday morning for a Monday hack night
+* On Monday morning for a Tuesday hack night
 
 #### Directly email previous breakouts ####
 
@@ -53,8 +53,8 @@ As you get replies from ongoing projects, direct them to edit their slide in the
 
 ## 1 weekday before: Ask for new projects from attendees ##
 
-* On Friday for a Monday hack night
-* On Monday for a Tuesday hack night
+* On Friday morning for a Monday hack night
+* On Monday morning for a Tuesday hack night
 
 #### Send email blast ####
 

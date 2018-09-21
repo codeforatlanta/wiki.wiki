@@ -58,9 +58,9 @@ As you get replies from ongoing projects, direct them to edit their slide in the
 
 #### Send email blast ####
 
-Send out a Meetup message to all attendees of the event. Go to the event page and choose Email Attendees from the right sidebar Tools dropdown menu:
+Send out a Meetup message to all attendees of the event. Go to the event page and choose Email Attendees from the right sidebar's Organizer Tools dropdown menu:
 
-![screenshot](http://i.imgur.com/ClFwLbE.png)
+![](https://user-images.githubusercontent.com/417/45859427-21935000-bd17-11e8-9dff-469a96c0ccd8.png)
 
 Choose to receive replies directly to your email address:
 

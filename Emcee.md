@@ -2,7 +2,7 @@
 
 * Update the introductory slides for the venue. They're in the [Hack Nights folder](https://drive.google.com/drive/folders/0BwD02wzgo_7IWThUenphbDFqMTg?usp=sharing) in Google Drive.
 * The "Slideshow" slide deck is meant to be played as an auto-rotating deck before the introductions start.
-* The "Intro" slide deck will contain all the announcements you go through. Copy and paste in the two most recent slides from [This Week In Civic Tech](https://c4a.me/twict).
+* The "Intro" slide deck will contain all the announcements you go through. Copy and paste in the most recent slide from [This Week In Civic Tech](https://c4a.me/twict).
 * Update the rest of the slides as needed, with an eye to any sponsor or event announcements. Ask Luigi and the rest of the leadership team for any updates.
 
 ## During the event ##

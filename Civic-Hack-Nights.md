@@ -1,7 +1,7 @@
 Civic hack nights are the main way Code for Atlanta does community organizing. Twice a month, we can be depended on to host an open space for any civic-minded, social good project. We have a regular schedule:
 
 * Second Monday of the month at The Garage in Tech Square
-* Fourth Tuesday of the month at Atlanta Tech Village
+* Fourth Wednesday of the month at Atlanta Tech Village
 
 We post all our events on [Meetup](https://www.meetup.com/codeforatlanta/), which is how we take registration and send email to the attendees. If you're on the leadership team and are not added as an organizer of our Meetup group, please contact Luigi.
 
